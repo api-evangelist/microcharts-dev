@@ -72,16 +72,121 @@ microcharts provides word-sized React chart components and tiny sparklines desig
 
 Everything profiled for microcharts is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/microcharts-dev/](https://apis.io/providers/microcharts-dev/)** — or go straight to one of the APIs or properties below.
 
+### APIs (3)
+
+- [microcharts Catalog API](https://apis.io/apis/microcharts-dev/microcharts-dev-catalog-api/) — The chart types, their props, and their data shapes.
+- [microcharts Discovery API](https://apis.io/apis/microcharts-dev/microcharts-dev-discovery-api/) — Files that map the site for agents and crawlers.
+- [microcharts Documentation API](https://apis.io/apis/microcharts-dev/microcharts-dev-documentation-api/) — Pages and their Markdown twins.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [microcharts Agentic Access](https://apis.io/agentic-access/microcharts-dev/microcharts-dev-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [ChartDocument](https://apis.io/schemas/microcharts-dev/microcharts-dev-chart-document/)
+- [ChartIndex](https://apis.io/schemas/microcharts-dev/microcharts-dev-chart-index/)
+- [McpServerCard](https://apis.io/schemas/microcharts-dev/microcharts-dev-mcp-server-card/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Microcharts Dev Context](https://apis.io/jsonld/microcharts-dev/microcharts-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [microcharts API Rules](https://apis.io/rules/microcharts-dev/microcharts-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [microcharts Domain Security](https://apis.io/security/microcharts-dev/microcharts-dev-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://microcharts.dev/)
 - [Documentation](https://microcharts.dev/docs)
+- [Getting started](https://microcharts.dev/agent-setup.md)
+- [Changelog](https://github.com/ganapativs/microcharts/releases)
+- [Privacy policy](https://microcharts.dev/privacy)
+- [GitHub](https://github.com/ganapativs)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/microcharts-dev/](https://apis.io/providers/microcharts-dev/).
+**Kin Score 39.7** — developing · rubric 0.47.0 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 62.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 20.9 |
+| Access clarity | 8.5 |
+
+**Agent readiness 37.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | documented (partial credit) |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 8.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/microcharts-dev/](https://apis.io/providers/microcharts-dev/).
 
 ## How this profile is made
 
