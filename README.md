@@ -1,4 +1,4 @@
-# microcharts.dev
+# microcharts
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,33 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-microcharts.dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://microcharts.dev/
+microcharts provides word-sized React chart components and tiny sparklines designed for minimal bundle size. The library offers over 100 chart types across four collections, with median chart size under 6 KB. It includes AI‑native features, composition tools, theming, accessibility, and performance optimizations, targeting developers who need lightweight, embeddable visualizations for web applications.
+
+**Areas:** Company · Charts · React · UI · OpenSource
+
+## microcharts on APIs.io
+
+Everything profiled for microcharts is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/microcharts-dev/](https://apis.io/providers/microcharts-dev/)** — or go straight to one of the APIs or properties below.
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://microcharts.dev/)
+- [Documentation](https://microcharts.dev/docs)
+
+## API Evangelist rating
+
+Not yet rated. See [apis.io/providers/microcharts-dev/](https://apis.io/providers/microcharts-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for microcharts: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/microcharts-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
